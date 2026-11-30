@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Understand Social | Jeremy Williams</title>
-<meta name="description" content="Paid ads and organic social for brands and creators. Five years brand-side. 460M+ views on content I have made and managed.">
+<meta name="description" content="Social, video and local visibility for brands and Orange County businesses. Five years brand-side at Spigen and Gorilla Mind. 460M+ views on content I have made and managed.">
 <link rel="canonical" href="https://understandsocial.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://understandsocial.com/">
@@ -97,6 +97,22 @@ section>.wrap{padding-block:clamp(72px,11vw,140px)}
 .door .price span{display:block;margin-top:10px;font-family:var(--mono);font-size:11.5px;line-height:1.6;letter-spacing:.06em;text-transform:uppercase;color:var(--ash)}
 .door .go{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rust)}
 
+.door.feature{border-color:var(--ink);grid-column:1/-1}
+.door.feature .tag{align-self:flex-start;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:6px 10px}
+.door .prices{display:grid;grid-template-columns:1fr;gap:18px;margin-top:auto}
+.door .prices .price{margin-top:0}
+
+/* local case study */
+.case{background:var(--paper-2)}
+.case .cols{margin-top:clamp(36px,5vw,56px);display:grid;grid-template-columns:1fr;gap:clamp(26px,4vw,48px)}
+.case h3{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);font-weight:600}
+.case ul{list-style:none;margin-top:14px;border-top:1px solid var(--line)}
+.case li{padding-block:14px;border-bottom:1px solid var(--line);font-size:16px;color:#3b3934;line-height:1.5}
+.case .wins{margin-top:clamp(36px,5vw,56px);display:grid;grid-template-columns:1fr;gap:0;background:var(--ink);color:var(--paper)}
+.case .wins .stat{padding:26px clamp(20px,3vw,32px);border-bottom:1px solid rgba(255,255,255,.16)}
+.case .wins .stat:nth-child(1),.case .wins .stat:nth-child(2){border-top:0}
+.case .note{margin-top:18px;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ash)}
+
 /* work */
 .work{background:var(--ink);color:var(--paper)}
 .work .head h2{color:var(--paper)}
@@ -126,7 +142,7 @@ section>.wrap{padding-block:clamp(72px,11vw,140px)}
 .about{background:var(--paper-2)}
 .about .wrap{display:grid;grid-template-columns:1fr;gap:clamp(34px,5vw,64px);align-items:center}
 .about .pic{width:min(100%,300px)}
-.about .pic img{width:100%;aspect-ratio:1;object-fit:cover}
+.about .pic img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 35%}
 .about .pic figcaption{margin-top:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ash);line-height:1.7}
 .about h2{font-size:clamp(30px,5.2vw,58px);line-height:1;font-weight:900;letter-spacing:-.04em}
 .about p{margin-top:22px;font-size:clamp(16.5px,2vw,20px);color:#3b3934;line-height:1.6;max-width:52ch}
@@ -166,6 +182,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   .stat:nth-child(n){border-top:1px solid rgba(255,255,255,.16)}
   .grid-v{grid-template-columns:repeat(3,1fr)}
   .doors{grid-template-columns:repeat(3,1fr)}
+  .door .prices{grid-template-columns:1fr 1fr}
+  .case .cols{grid-template-columns:1fr 1fr}
+  .case .wins{grid-template-columns:repeat(3,1fr)}
+  .case .wins .stat{border-bottom:0;border-right:1px solid rgba(255,255,255,.16)}
+  .case .wins .stat:last-child{border-right:0}
   .step{grid-template-columns:auto 1fr 1fr;gap:26px 40px;align-items:center}
   .step p{grid-column:3;margin-top:0}
   .about .wrap{grid-template-columns:300px 1fr}
@@ -183,6 +204,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
     <div class="links">
       <a href="#work">Work</a>
       <a href="#services">Services</a>
+      <a href="#results">Results</a>
       <a href="#process">Process</a>
       <a href="#about">About</a>
     </div>
@@ -194,7 +216,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   <div class="wrap">
     <p class="eyebrow">Social &amp; creative strategy</p>
     <h1>Social that actually moves the <em>needle</em>.</h1>
-    <p class="sub">Paid ads and organic social for brands and creators.</p>
+    <p class="sub">I grew Spigen's TikTok from 1.5K to 560K and ran social for Gorilla Mind. Now I help brands and Orange County businesses get found, picked and remembered.</p>
     <a class="btn" href="#contact">Work with me</a>
     <p class="eyebrow where">Jeremy Williams. Orange County, CA.</p>
   </div>
@@ -215,10 +237,26 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   <div class="wrap">
     <div class="head rv">
       <p class="eyebrow">Pick the door that fits</p>
-      <h2>Three ways to work together.</h2>
+      <h2>Four ways to work together.</h2>
       <p>Prices below are starting points. The full plan happens in conversation.</p>
     </div>
     <div class="doors">
+      <a class="door feature rv" href="https://buy.stripe.com/3cI5kF60j9Z3g7O02zaVa07" rel="noopener">
+        <span class="tag">Orange County</span>
+        <h3>Local businesses</h3>
+        <p>Get found on Google, Yelp and AI search like ChatGPT, with real video of your team and your space every month. Start with a game plan: I check your Google profile, Yelp, website, Instagram and what AI search says about you next to your top three competitors, then we walk through it together.</p>
+        <div class="prices">
+          <div class="price">
+            <b>$300</b>
+            <span>Visibility Game Plan. Full check, a 30-minute call and a 90-day plan. Credited toward your first month.</span>
+          </div>
+          <div class="price">
+            <b><sup>from</sup>$2,500<sup class="per">/mo</sup></b>
+            <span>Local Growth System. Listings and reviews handled, a monthly shoot day, short videos, posts, ads and a monthly report. 3 month minimum.</span>
+          </div>
+        </div>
+        <span class="go">Get your game plan &rarr;</span>
+      </a>
       <a class="door rv" href="#contact">
         <span class="n">01</span>
         <h3>Brands</h3>
@@ -250,6 +288,39 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
         <span class="go">Start here &rarr;</span>
       </a>
     </div>
+  </div>
+</section>
+
+<section class="case" id="results">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">Local results</p>
+      <h2>A local shop in Lake Forest, from half-built to holiday record.</h2>
+    </div>
+    <div class="cols">
+      <div class="rv">
+        <h3>Where they started</h3>
+        <ul>
+          <li>About 17,000 people a month were already finding them on Google, but the profile had no description, no posts in four years and photos from 2018.</li>
+          <li>Unnecessary website costs and an inconsistent online presence, with different hours and info across Google, Yelp and their own site.</li>
+        </ul>
+      </div>
+      <div class="rv">
+        <h3>What we did</h3>
+        <ul>
+          <li>A Black Friday campaign: in-store flyers, posts, texts and emails to past customers, and a two-tier timed sale.</li>
+          <li>Rebuilt the Google profile: hours, categories, services, description and holiday hours.</li>
+          <li>Fixed Yelp and started replying to reviews.</li>
+          <li>A better in-store experience and better use of monthly spend.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wins rv">
+      <div class="stat"><b>+32%</b><span>Black Friday sales vs. the year prior</span></div>
+      <div class="stat"><b>+24%</b><span>Average sale</span></div>
+      <div class="stat"><b>+7%</b><span>Orders</span></div>
+    </div>
+    <p class="note">November 2026. Updated monthly as the new numbers come in.</p>
   </div>
 </section>
 
@@ -299,6 +370,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
     <div class="rv">
       <h2>About me.</h2>
       <p>I am Jeremy Williams, a social and creative strategist in Orange County, CA. I spent five years running social brand-side at Spigen and Gorilla Mind, where I grew the TikTok from 1.5K to 560K in-house and the YouTube channel from 40K to 340K subscribers. I have sat on the brand side of the ad account, so I know what a winning hook looks like in the numbers, not just in a feed. I am also an ISSA certified coach, which is why fitness and supplement brands tend to find me first.</p>
+      <p>Everything is shot in my own fully equipped studio in Orange County: cameras, lighting, audio and headshots. My own AI operations team handles the busywork, so you get agency-level output from one accountable person.</p>
     </div>
   </div>
 </section>
@@ -326,7 +398,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
 <footer>
   <div class="wrap">
     <span>Understand Social</span>
-    <span>Jeremy Williams. Orange County, CA.</span>
+    <span>Jeremy Williams. PO Box 51401, Irvine CA 92619.</span>
   </div>
 </footer>
 
